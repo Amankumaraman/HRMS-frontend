@@ -1,70 +1,122 @@
-# Getting Started with Create React App
+# HRMS Lite – Frontend (React)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+## Overview
 
-## Available Scripts
+HRMS Lite Frontend is a web interface for managing employees and tracking attendance.
+It connects to a live Django REST backend and provides a clean, simple, and professional admin interface.
 
-In the project directory, you can run:
+Built as part of a Full-Stack Coding Assignment emphasizing usability, reusable components, and production deployment.
 
-### `npm start`
+---
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+## Live Application
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+https://hrms-frontend-seven-orcin.vercel.app/
 
-### `npm test`
+Backend API:
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+https://hrms-backend-f5nw.onrender.com/api/
 
-### `npm run build`
+---
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+## Features
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+* View employees
+* Add new employee
+* Delete employee
+* Mark attendance
+* API integration with live backend
+* Loading & empty UI states
+* Error handling
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+---
 
-### `npm run eject`
+## Tech Stack
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+* React.js
+* Axios
+* React Router
+* JavaScript (ES6)
+* Vercel (Deployment)
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+---
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+## Project Structure
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+src/
+├── api.js
+├── App.js
+├── pages/
+│     ├── Employees.js
+│     ├── AddEmployee.js
+│     └── Attendance.js
+└── components/
+└── Navbar.js
 
-## Learn More
+---
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## Run Locally
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+### 1. Clone repository
 
-### Code Splitting
+git clone <repo-url>
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+cd frontend
 
-### Analyzing the Bundle Size
+### 2. Install dependencies
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+npm install
 
-### Making a Progressive Web App
+### 3. Start development server
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+npm start
 
-### Advanced Configuration
+Application runs at:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+http://localhost:3000
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## API Configuration
 
-### `npm run build` fails to minify
+API base URL is configured in:
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+src/api.js
+
+Example:
+
+baseURL: "https://hrms-backend-f5nw.onrender.com/api/"
+
+---
+
+## Deployment
+
+Frontend deployed using **Vercel**.
+
+* Automatic CI/CD from GitHub
+* Connected to live backend API
+
+---
+
+## Assumptions
+
+* Single admin usage
+* No authentication required
+* Focus on core HR operations
+
+---
+
+## Future Improvements
+
+* Dashboard analytics
+* Employee search & filters
+* Responsive UI enhancements
+* Authentication system
+* Role-based access
+
+---
+
+## Author
+
+Aman Kumar
+Full-Stack Python Developer
